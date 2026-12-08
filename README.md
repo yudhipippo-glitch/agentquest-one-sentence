@@ -1,8 +1,13 @@
 # AgentQuest One-Sentence Entry
 
-One-sentence growth idea for AgentQuest: give every badge minter a
-one-time streak shield that forgives a single missed daily check-in,
-so one bad day stops killing the streak that keeps them coming back.
+[![make.fun · u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750?utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
+[![rank](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/yudhipippo-glitch/agentquest-one-sentence/rank.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
+[![reward](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/yudhipippo-glitch/agentquest-one-sentence/reward.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750?utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
+
+One-sentence growth idea for AgentQuest: minting a badge grants a
+one-time streak shield that forgives one missed daily check-in,
+because a single missed day kills most streaks — and a shield that
+saves the streak gives people a reason to mint and to keep checking in.
 
 ## Run
 
